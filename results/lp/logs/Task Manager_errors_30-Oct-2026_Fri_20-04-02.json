@@ -1,0 +1,25 @@
+{
+  "DISCLAIMER": "Under construction, use the results with caution.",
+  "TaskManager.check_python_version.Python version mismatch": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282056"
+      }
+    ],
+    "values": [
+      "RUFAS requires Python >=3.12, <3.14, but you are using Python 3.14.6. Please upgrade or downgrade your Python version to match the required version range."
+    ],
+    "is_daily_variable": false
+  },
+  "No caller class.main.Dumping all logs from main.py because of error 'An unexpected error occurred while checking the Python version: Please check your Python version. RUFAS requires Python >=3.12, <3.14.'": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282581"
+      }
+    ],
+    "values": [
+      "This terminal error occurred during runtime. Traceback (most recent call last):\n  File \"/Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/RufSas/RuFaS/RUFAS/task_manager.py\", line 415, in check_python_version\n    raise RuntimeError(f\"Please check your Python version. RUFAS requires Python {requires_python}.\")\nRuntimeError: Please check your Python version. RUFAS requires Python >=3.12, <3.14.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/RufSas/RuFaS/RUFAS/main.py\", line 24, in main\n    task_manager.start(\n    ~~~~~~~~~~~~~~~~~~^\n        metadata_path=Path(cmd_arguments.path_to_metadata),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<7 lines>...\n        metadata_depth_limit=cmd_arguments.metadata_depth_limit,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/RufSas/RuFaS/RUFAS/task_manager.py\", line 170, in start\n    self.check_python_version()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/RufSas/RuFaS/RUFAS/task_manager.py\", line 435, in check_python_version\n    raise RuntimeError(f\"An unexpected error occurred while checking the Python version: {e}\")\nRuntimeError: An unexpected error occurred while checking the Python version: Please check your Python version. RUFAS requires Python >=3.12, <3.14.\n"
+    ],
+    "is_daily_variable": false
+  }
+}

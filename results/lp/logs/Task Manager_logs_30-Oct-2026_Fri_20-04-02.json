@@ -1,0 +1,74 @@
+{
+  "DISCLAIMER": "Under construction, use the results with caution.",
+  "OutputManager.create_directory.Attempting to create a new directory.": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.280898"
+      },
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282602"
+      },
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282658"
+      }
+    ],
+    "values": [
+      "Attempting to create a new directory at /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp.",
+      "Attempting to create a new directory at /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs.",
+      "Attempting to create a new directory at /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs."
+    ],
+    "is_daily_variable": false
+  },
+  "OutputManager.create_directory.Directory successfully created.": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.280931"
+      },
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282648"
+      },
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282668"
+      }
+    ],
+    "values": [
+      "Created a new directory at /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp.",
+      "Created a new directory at /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs.",
+      "Created a new directory at /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs."
+    ],
+    "is_daily_variable": false
+  },
+  "OutputManager._list_to_file_txt.save_txt_file_try": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282681"
+      }
+    ],
+    "values": [
+      "Attempting to save to /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs/Task Manager_variable_names_30-Oct-2026_Fri_20-04-02.txt."
+    ],
+    "is_daily_variable": false
+  },
+  "OutputManager._list_to_file_txt.save_txt_file_success": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282744"
+      }
+    ],
+    "values": [
+      "Successfully saved to /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs/Task Manager_variable_names_30-Oct-2026_Fri_20-04-02.txt."
+    ],
+    "is_daily_variable": false
+  },
+  "OutputManager.dict_to_file_json.save_dict_file_try": {
+    "info_maps": [
+      {
+        "timestamp": "30-Oct-2026_Fri_20-04-02.282781"
+      }
+    ],
+    "values": [
+      "Attempting to save to /Users/rhuan/Documents/faculdade/6_periodo/po/Addon-RufSas/results/lp/logs/Task Manager_logs_30-Oct-2026_Fri_20-04-02.json."
+    ],
+    "is_daily_variable": false
+  }
+}
